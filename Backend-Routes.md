@@ -14,32 +14,42 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `GET /api/landing`
 
-## Boards
-* A logged in user can load, add, delete, and update a list of boards on their Pinterest account. 
-  * `GET /api/boards`
-  * `GET /api/boards/:name`
-  * `POST /api/boards`
-  * `PUT /api/boards/:name`
-  * `DELETE /api/boards/:id`
-
 ## Pins
 
 * A logged in user can load, add, delete, and update pins listed in their boards.
+  * `GET /api/pin`
+  * `GET /api/pin/:id`
+  * `POST /api/pin`
+  * `PUT /api/pin/:id`
+  * `DELETE /api/pin/:id`
   
-  * `GET /api/users/:id/boards/:name/pins`
+ [ * `GET /api/users/:id/boards/:name/pins`
   * `GET /api/users/:id/boards/:name/pins/:id`
   * `POST /api/users/:id/boards/:id/pins`
   * `PUT /api/users/:id/boards/:id/pins/:id`
-  * `DELETE /api/users/:id/boards/pins/:id`
+  * `DELETE /api/users/:id/boards/pins/:id`]
+
+## Boards
+* A logged in user can load, add, delete, and update a list of boards on their Pinterest account. 
+  * `GET /api/users/:id/boards`
+  * `GET /api/users/:id/boards/:name`
+  * `POST /api/users/:id/boards`
+  * `PUT /api/users/:id/boards/:name`
+  * `DELETE /api/users/:id/boards/:name`
 
 ## Comments
 
 * A logged in user can leave a comment for a product as well as load, delete and update.
- 
-  * `GET /api/users/:id/boards/:id/pins/:id/comments`
+   * `GET /api/pin/:id/comments`
+   * `POST /api/pin/:id/comments`
+   * `PUT /api/pin/:id/comments/:id`
+   * `DELETE /api/pin/comments/:id`
+
+
+  [* `GET /api/users/:id/boards/:id/pins/:id/comments`
   * `POST /api/users/:id/boards/:id/pins/:id/comments`
   * `PUT /api/users/:id/boards/:id/pins/:id/comments/:id`
-  * `DELETE /api/users/:id/boards/:id/pins/:id/comments/:id`
+  * `DELETE /api/users/:id/boards/:id/pins/:id/comments/:id`]
 
 ## Images 
 
@@ -53,4 +63,4 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A user can do a search for pins using keywords correlating to the name of the pin
 
-  * `POST /api/users/:id/search
+  * `POST /api/users/:id/search`
