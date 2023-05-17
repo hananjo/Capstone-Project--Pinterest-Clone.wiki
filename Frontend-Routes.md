@@ -77,13 +77,13 @@ This page displays the Pins details with its features, name, description, and co
 
 ## This page displays an image of the pin as well as a navigation bar with a login/signup or logout button. Each logged in user can load, post and delete an image to a pin listing. 
 
-* `GET /pin/:id`
+* `GET /pin/:id/`
 * `POST /pin/new`
-* `DELETE /pin/:id`
+* `DELETE /pin/image/:id`
 
 ### Search 
 
-## `/pin/
+## `/search`
 
 ## This feature allows you to search a keyword which will pull up all pins that is associated with that word
 
