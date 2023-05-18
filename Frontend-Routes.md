@@ -40,9 +40,9 @@ This page displays the most recent Pins and their name and short description, as
 
 This page displays the Pins details with its features, name, description, and comments, as well as a navigation bar with login/signup or logout buttons.  Each Pin has an update and delete button _if it belongs to the currently logged in user_.  Logged in users can add pins to a board and also leave a comment on this page.
 
-* `GET /pin/:id`
-* `POST /pin/:id/boards/:name`
-* `POST /products/:id/reviews`
+* `GET /pins/:id`
+* `POST /pins/:id/boards/:id`
+* `POST /pins/:id/comments`
 * `POST /pin/new`
 * `PUT /pin/:id`
 * `DELETE /pin/:id/comment`
