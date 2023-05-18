@@ -17,11 +17,11 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Pins
 
 * A logged in user can load, add, delete, and update pins listed in their boards.
-  * `GET /api/pin`
-  * `GET /api/pin/:id`
-  * `POST /api/pin`
-  * `PUT /api/pin/:id`
-  * `DELETE /api/pin/:id`
+  * `GET /api/pins`
+  * `GET /api/pins/:id`
+  * `POST /api/pins`
+  * `PUT /api/pins/:id`
+  * `DELETE /api/pins/:id`
   
  [ * `GET /api/users/:id/boards/:name/pins`
   * `GET /api/users/:id/boards/:name/pins/:id`
@@ -32,35 +32,30 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Boards
 * A logged in user can load, add, delete, and update a list of boards on their Pinterest account. 
   * `GET /api/users/:id/boards`
-  * `GET /api/users/:id/boards/:name`
+  * `GET /api/users/:id/boards/:id`
   * `POST /api/users/:id/boards`
-  * `PUT /api/users/:id/boards/:name`
-  * `DELETE /api/users/:id/boards/:name`
+  * `PUT /api/users/:id/boards/:id`
+  * `DELETE /api/users/:id/boards/:id`
 
 ## Comments
 
 * A logged in user can leave a comment for a product as well as load, delete and update.
-   * `GET /api/pin/:id/comments`
-   * `POST /api/pin/:id/comments`
-   * `PUT /api/pin/:id/comments/:id`
-   * `DELETE /api/pin/comments/:id`
+   * `GET /api/pins/:id/comments`
+   * `POST /api/pins/:id/comments`
+   * `PUT /api/pins/:id/comments/:id`
+   * `DELETE /api/pins/comments/:id`
 
-
-  [* `GET /api/users/:id/boards/:id/pins/:id/comments`
-  * `POST /api/users/:id/boards/:id/pins/:id/comments`
-  * `PUT /api/users/:id/boards/:id/pins/:id/comments/:id`
-  * `DELETE /api/users/:id/boards/:id/pins/:id/comments/:id`]
 
 ## Images 
 
 * A logged in user can load, add and delete an image for a pin
 
-  * `GET /api/pins/:id/image`
-  * `POST /api/pins/:id/image`
-  * `DELETE /api/image/:id`
+  * `GET /api/pins/:id/images`
+  * `POST /api/pins/:id/images`
+  * `DELETE /api/images/:id`
 
 ## Search
 
 * A user can do a search for pins using keywords correlating to the name of the pin
 
-  * `POST /api/users/:id/search`
+  * `POST /api/pins/search`
