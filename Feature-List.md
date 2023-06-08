@@ -31,8 +31,8 @@ PinterestClone, a Pinterest clone, is a website for users to post images to be p
 ## 5. Images
 
 * Logged in users can add an image to a given pin.
-* Logged in users can update or delete an image for a pin.
-* All users that browsing can view the images on a pin.
+* Logged in users can update an image for a pin.
+* All users that are browsing can view the images on a pin.
 
 ## 6. Search
 
